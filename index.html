@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Up Blessings — Words of Comfort & Peace</title>
+
+<style>
+:root{
+    --bg:#0b1220;
+    --surface:rgba(255,255,255,0.05);
+    --card:rgba(255,255,255,0.04);
+    --border:rgba(255,255,255,0.08);
+    --primary:#a5b4fc;
+    --accent:#fda4af;
+    --text:#e5e7eb;
+    --muted:#9ca3af;
+}
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family: system-ui, sans-serif;
+    background: radial-gradient(circle at top, #111827, var(--bg));
+    color:var(--text);
+}
+
+/* NAV */
+.nav{
+    display:flex;
+    justify-content:space-between;
+    padding:18px 45px;
+    background:rgba(0,0,0,0.35);
+    backdrop-filter: blur(14px);
+    border-bottom:1px solid var(--border);
+}
+
+.nav h2{
+    color:var(--primary);
+    letter-spacing:1px;
+}
+
+.nav a{
+    margin-left:18px;
+    text-decoration:none;
+    color:var(--muted);
+    font-size:0.9rem;
+}
+
+.nav a:hover{
+    color:var(--accent);
+}
+
+/* HERO */
+.hero{
+    text-align:center;
+    padding:140px 20px 90px;
+}
+
+.hero h1{
+    font-size:3.4rem;
+    background: linear-gradient(90deg, var(--primary), var(--accent));
+    -webkit-background-clip:text;
+    color:transparent;
+}
+
+.hero p{
+    margin-top:14px;
+    max-width:700px;
+    margin:auto;
+    color:var(--muted);
+    line-height:1.8;
+}
+
+/* SECTION */
+.section{
+    max-width:1050px;
+    margin:auto;
+    padding:70px 25px;
+}
+
+.section h2{
+    color:var(--primary);
+    margin-bottom:18px;
+}
+
+.section p{
+    line-height:1.9;
+    margin-bottom:16px;
+}
+
+/* CARDS */
+.grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:18px;
+    margin-top:35px;
+}
+
+.card{
+    background:var(--card);
+    border:1px solid var(--border);
+    padding:22px;
+    border-radius:16px;
+    transition:0.3s;
+}
+
+.card:hover{
+    transform:translateY(-6px);
+    border-color:var(--primary);
+}
+
+.card h3{
+    color:var(--accent);
+    margin-bottom:10px;
+}
+
+/* CALLOUT */
+.callout{
+    background:rgba(165,180,252,0.08);
+    border-left:4px solid var(--primary);
+    padding:18px;
+    margin:30px 0;
+    border-radius:10px;
+    color:var(--muted);
+}
+
+/* FOOTER */
+.footer{
+    text-align:center;
+    padding:35px;
+    border-top:1px solid var(--border);
+    color:var(--muted);
+    margin-top:50px;
+}
+
+a{ color: var(--accent); }
+</style>
+</head>
+
+<body>
+
+<!-- NAV -->
+<div class="nav">
+    <h2>Up Blessings</h2>
+    <div>
+        <a href="#intro">Intro</a>
+        <a href="#comfort">Comfort</a>
+        <a href="#support">Support</a>
+    </div>
+</div>
+
+<!-- HERO -->
+<section class="hero">
+    <h1>Words That Bring Peace</h1>
+    <p>Gentle prayers, thoughtful expressions, and comforting guidance for moments of loss and remembrance.</p>
+</section>
+
+<!-- INTRO -->
+<section class="section" id="intro">
+    <h2>Finding the Right Words in Difficult Moments</h2>
+
+    <p>
+        When someone experiences loss, words often feel difficult to find. In such moments, simple and sincere expressions can offer more comfort than elaborate messages.
+        The goal is not perfection, but compassion and presence.
+    </p>
+
+    <p>
+        A helpful reference for expressing sympathy thoughtfully is
+        <a href="https://upblessings.com/beautiful-things-to-say-when-someone-dies/">Beautiful Things to Say When Someone Dies</a>,
+        which highlights meaningful ways to offer support with sensitivity and care.
+    </p>
+
+    <div class="callout">
+        Sometimes the most powerful message is simply showing that you care.
+    </div>
+
+    <p>
+        Even short words, when spoken sincerely, can provide emotional comfort during grief.
+    </p>
+</section>
+
+<!-- COMFORT -->
+<section class="section" id="comfort">
+    <h2>Expressions of Comfort</h2>
+
+    <div class="grid">
+
+        <div class="card">
+            <h3>Gentle Support</h3>
+            <p>Simple words that acknowledge pain and show presence.</p>
+        </div>
+
+        <div class="card">
+            <h3>Respectful Silence</h3>
+            <p>Sometimes being present matters more than speaking.</p>
+        </div>
+
+        <div class="card">
+            <h3>Heartfelt Prayers</h3>
+            <p>Spiritual comfort that brings calm and strength.</p>
+        </div>
+
+    </div>
+</section>
+
+<!-- SUPPORT -->
+<section class="section" id="support">
+    <h2>How to Offer Support</h2>
+
+    <p>
+        Supporting someone in grief is about listening, patience, and emotional presence rather than trying to fix their pain.
+    </p>
+
+    <p>
+        Avoid overexplaining—simple acknowledgment of their loss is often enough.
+    </p>
+
+    <p>
+        Consistent care over time is more meaningful than one-time messages.
+    </p>
+</section>
+
+<!-- FOOTER -->
+<div class="footer">
+    © 2026 Up Blessings — Comfort, prayers, and meaningful words for healing.
+</div>
+
+</body>
+</html>
